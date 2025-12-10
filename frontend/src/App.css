@@ -1,0 +1,70 @@
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f6fb 0%, #edf0ff 100%);
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.8), rgba(239, 242, 255, 0.9));
+}
+
+.glass-card {
+  width: 100%;
+  max-width: 880px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 25px 80px rgba(108, 99, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(16px);
+}
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.chat-container {
+  height: calc(100vh - 160px);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.message-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.message-item--user {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(15, 3, 49, 0.05);
+  white-space: pre-wrap;
+}
+
+.message-bubble.user {
+  background: linear-gradient(135deg, #857bff, #6c63ff);
+  color: #fff;
+}
+
+.message-bubble.assistant {
+  background: #ffffff;
+  border: 1px solid #eef0ff;
+}
